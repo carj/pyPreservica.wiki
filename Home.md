@@ -1,6 +1,8 @@
 # Welcome to the pyPreservica wiki!
 
-This is a place to show case some of the example use cases for pyPreservica
+This is a place to show some of the example use cases for pyPreservica
+
+## Metadata Templates
 
 * [Updating a descriptive metadata template element value on all assets in a folder](https://gist.github.com/carj/113ae3ffbb98b99118305a5855be5cfe)
 * [Adding a new descriptive metadata template element](https://gist.github.com/carj/dbaebeb5736568acba9c757f395fe1b5)
