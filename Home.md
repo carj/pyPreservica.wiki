@@ -2,5 +2,5 @@
 
 This is a place to show case some of the example use cases for pyPreservica
 
-* Updating a descriptive metadata template element value on all assets in a folder
+* [Updating a descriptive metadata template element value on all assets in a folder](https://gist.github.com/carj/113ae3ffbb98b99118305a5855be5cfe)
 * Adding a new descriptive metadata template element
