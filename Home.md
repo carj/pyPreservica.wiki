@@ -1,4 +1,4 @@
-# Welcome to the pyPreservica wiki!
+# Welcome to the pyPreservica wiki
 
 This is a place to show some of the example use cases for pyPreservica
 
